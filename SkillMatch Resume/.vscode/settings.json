@@ -1,0 +1,14 @@
+{
+  // Suppress missing-import errors when project dependencies are not installed
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "none"
+  },
+
+  // Add project root to analysis path to help resolve local modules
+  "python.analysis.extraPaths": [
+    "./"
+  ],
+
+  // Suggest a default venv path (adjust if you use a different venv name)
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe"
+}

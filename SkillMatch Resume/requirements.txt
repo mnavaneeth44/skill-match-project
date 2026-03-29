@@ -1,0 +1,14 @@
+flask
+scikit-learn
+nltk
+pdfminer.six
+python-docx
+pandas
+matplotlib
+spacy
+sentence-transformers
+Flask-SQLAlchemy
+Flask-Login
+Flask-WTF
+WTForms
+Werkzeug
